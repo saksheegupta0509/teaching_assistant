@@ -24,7 +24,7 @@ from app.models.schemas import (
 router = APIRouter(prefix="/api/internal", tags=["internal"])
 
 # ContextAI's existing public endpoints run on this same backend.
-CONTEXTAI_SELF_URL = "http://127.0.0.1:8000"
+CONTEXTAI_SELF_URL = "http://127.0.0.1:8001"
 
 
 async def verify_internal_key(
